@@ -88,7 +88,7 @@ const App = () => {
 
       </div>
       <div class="col-span-5 md:col-span-4 ">
-        <div className="p-6 text-left text-zinc-200 overflow-y-auto h-170">
+        <div className="p-6 text-left text-zinc-200 overflow-y-auto h-163">
           {!askedQues && (
             <div className="h-full flex items-center justify-center text-2xl text-zinc-400">
               What can I help you with today?
